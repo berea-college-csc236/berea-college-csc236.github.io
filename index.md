@@ -6,6 +6,18 @@
 
 ---
 
+## Day 39: Monday,  November 30, 2026
+
+### Day 39: In class
+
+- Exam E2
+
+### Day 39: Outside of class
+
+- Make progress on your project.
+
+## Enjoy the long Thanksgiving Break!
+
 ## Day 38: Friday,  November 20, 2026
 
 ### Day 38: In class
