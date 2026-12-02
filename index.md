@@ -6,6 +6,17 @@
 
 ---
 
+## Day 40: Wednesday, December 2, 2026
+
+### Day 40: In class
+
+- Final project updates
+- Complete [FP2: Making Progress on the Project](https://docs.google.com/document/d/1L2axw33YzWMGzPS1zUv1WoqepfmFIhdndG9zveKL-PY/edit?usp=sharing)
+
+### Day 40: Outside of class
+
+- Complete [A14: Peer Instruction Survey II](https://forms.gle/qC7mo5FQhgXpZdLt5)
+
 ## Day 39: Monday,  November 30, 2026
 
 ### Day 39: In class
