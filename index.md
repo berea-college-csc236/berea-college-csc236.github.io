@@ -6,6 +6,21 @@
 
 ---
 
+## Day 41: Friday, December 4, 2026
+
+### Day 41: In class
+
+- Discuss the final project and [Final Project Requirements](https://docs.google.com/document/d/15JyajlDZ2-LW9KPa-DKm5LZSXBN10lFX6OzK4ryG4uA/edit?tab=t.0#heading=h.c1x99npetnfu)
+- Complete homework assigned in [FP3: Project Complexity Analysis](https://docs.google.com/document/d/1RWkZEl1XNMVA-PfnAdD9Teip1oirXtkDnU_vtboWloA) by Monday, December 7, 2026 at 5 pm.
+
+### Day 41: Outside of class
+
+- Complete homework assigned in [FP3: Project Complexity Analysis](https://docs.google.com/document/d/1RWkZEl1XNMVA-PfnAdD9Teip1oirXtkDnU_vtboWloA) by Monday, December 8, 2025=6 at 5 pm. Note that this complexity analysis contributes to your final project grade.
+- Complete [FPV: Final Project Video and Final Transcript](https://docs.google.com/document/d/17YmTJYWzVriYggUipkHsSzqzFxamCTT3BZWiE0dA2s0/edit?usp=sharing) by 8 am on the date of our final exam period. The videos will be presented during our final exam period. We will also do a project evaluation in class during the final exam period. 
+  - Presentation Day! The final exam period is 3:00 pm on Wednesday, December 9. Note that the video components of the final project  [FPV: Final Project Video and Final Transcript](https://docs.google.com/document/d/17YmTJYWzVriYggUipkHsSzqzFxamCTT3BZWiE0dA2s0/edit?usp=sharing) are due by 12 Noon on Wednesday, December 9.
+
+---
+
 ## Day 40: Wednesday, December 2, 2026
 
 ### Day 40: In class
